@@ -1,0 +1,156 @@
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\MyhticalPonsell.exe.config
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\MyhticalPonsell.exe
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\MyhticalPonsell.pdb
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.csproj.AssemblyReference.cache
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.frmLogin.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Properties.Resources.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.csproj.GenerateResource.cache
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.csproj.CoreCompileInputs.cache
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.exe
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.pdb
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.frmMain.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.UserInterface.frmMainMaster.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.UserInterface.frmMainTransaksi.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.UserInterface.frmMainLaporan.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.UserInterface.frmMainTentang.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmBarang.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmPemasok.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmPelanggan.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmCariBarang.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmCariPemasok.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmCariPelanggan.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.CariPembelian.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.frmPembelian.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.CariPenjualan.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.frmPenjualan.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.CariPersediaan.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.frmPersediaan.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.Shared.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\bin\Debug\stdole.dll
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmCRViewer.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanDaftarBarang.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.csproj.CopyComplete
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanDaftarPelanggan.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanDaftarPemasok.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanPembelian.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanPenjualan.resources
+E:\Mikroskill\Semester 3\Pengembangan Aplikasi Bisnis\Tugas\Tugas 2 (Kel)\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanPersediaan.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\MyhticalPonsell.exe.config
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\MyhticalPonsell.exe
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\MyhticalPonsell.pdb
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\stdole.dll
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.frmLogin.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.frmMain.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmCRViewer.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanDaftarBarang.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanDaftarPelanggan.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanDaftarPemasok.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanPembelian.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanPenjualan.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanPersediaan.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmBarang.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmCariBarang.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmCariPelanggan.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmCariPemasok.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmPelanggan.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmPemasok.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Properties.Resources.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.CariPembelian.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.CariPenjualan.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.CariPersediaan.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.frmPembelian.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.frmPenjualan.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.frmPersediaan.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.UserInterface.frmMainLaporan.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.UserInterface.frmMainMaster.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.UserInterface.frmMainTentang.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.UserInterface.frmMainTransaksi.resources
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.csproj.GenerateResource.cache
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.csproj.CopyComplete
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.exe
+C:\Users\LENOVO\Documents\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.pdb
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\MyhticalPonsell.exe.config
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\MyhticalPonsell.exe
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\MyhticalPonsell.pdb
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\bin\Debug\stdole.dll
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.frmLogin.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.frmMain.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmCRViewer.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanDaftarBarang.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanDaftarPelanggan.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanDaftarPemasok.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanPembelian.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanPenjualan.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Laporan.frmLaporanPersediaan.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmBarang.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmCariBarang.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmCariPelanggan.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmCariPemasok.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmPelanggan.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Master.frmPemasok.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Properties.Resources.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.CariPembelian.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.CariPenjualan.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.CariPersediaan.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.frmPembelian.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.frmPenjualan.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.Transaksi.frmPersediaan.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.UserInterface.frmMainLaporan.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.UserInterface.frmMainMaster.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.UserInterface.frmMainTentang.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.UserInterface.frmMainTransaksi.resources
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.csproj.GenerateResource.cache
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.csproj.CopyComplete
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.exe
+C:\Users\LENOVO\Documents\KULIAH\SEMESTER 3\PAB\Tugas_MythicalPonsel\MyhticalPonsell\MyhticalPonsell\obj\Debug\MyhticalPonsell.pdb

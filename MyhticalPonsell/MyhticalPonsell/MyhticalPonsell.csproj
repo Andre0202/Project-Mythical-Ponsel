@@ -1,0 +1,472 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F0385B9C-27A9-4185-B329-DDFF209FC57D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>MyhticalPonsell</RootNamespace>
+    <AssemblyName>MyhticalPonsell</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Laporan\crDaftarBarang.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>crDaftarBarang.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Laporan\crDaftarPelanggan.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>crDaftarPelanggan.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Laporan\crDaftarPemasok.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>crDaftarPemasok.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Laporan\crLaporanPersediaan.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>crLaporanPersediaan.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Laporan\crPenjualan.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>crPenjualan.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Laporan\crPembelian.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>crPembelian.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Laporan\dsMythicalPonsel.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsMythicalPonsel.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Laporan\frmCRViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Laporan\frmCRViewer.Designer.cs">
+      <DependentUpon>frmCRViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Laporan\frmLaporanDaftarBarang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Laporan\frmLaporanDaftarBarang.Designer.cs">
+      <DependentUpon>frmLaporanDaftarBarang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Laporan\frmLaporanDaftarPelanggan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Laporan\frmLaporanDaftarPelanggan.Designer.cs">
+      <DependentUpon>frmLaporanDaftarPelanggan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Laporan\frmLaporanDaftarPemasok.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Laporan\frmLaporanDaftarPemasok.Designer.cs">
+      <DependentUpon>frmLaporanDaftarPemasok.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Laporan\frmLaporanPembelian.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Laporan\frmLaporanPembelian.Designer.cs">
+      <DependentUpon>frmLaporanPembelian.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Laporan\frmLaporanPenjualan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Laporan\frmLaporanPenjualan.Designer.cs">
+      <DependentUpon>frmLaporanPenjualan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Laporan\frmLaporanPersediaan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Laporan\frmLaporanPersediaan.Designer.cs">
+      <DependentUpon>frmLaporanPersediaan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmBarang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmBarang.Designer.cs">
+      <DependentUpon>frmBarang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmCariBarang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmCariBarang.Designer.cs">
+      <DependentUpon>frmCariBarang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmCariPelanggan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmCariPelanggan.Designer.cs">
+      <DependentUpon>frmCariPelanggan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmCariPemasok.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmCariPemasok.Designer.cs">
+      <DependentUpon>frmCariPemasok.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmPelanggan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmPelanggan.Designer.cs">
+      <DependentUpon>frmPelanggan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmPemasok.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmPemasok.Designer.cs">
+      <DependentUpon>frmPemasok.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Transaksi\CariPembelian.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaksi\CariPembelian.Designer.cs">
+      <DependentUpon>CariPembelian.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaksi\CariPenjualan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaksi\CariPenjualan.Designer.cs">
+      <DependentUpon>CariPenjualan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaksi\CariPersediaan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaksi\CariPersediaan.Designer.cs">
+      <DependentUpon>CariPersediaan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaksi\frmPembelian.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaksi\frmPembelian.Designer.cs">
+      <DependentUpon>frmPembelian.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaksi\frmPenjualan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaksi\frmPenjualan.Designer.cs">
+      <DependentUpon>frmPenjualan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaksi\frmPersediaan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaksi\frmPersediaan.Designer.cs">
+      <DependentUpon>frmPersediaan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserInterface\frmMainLaporan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserInterface\frmMainLaporan.Designer.cs">
+      <DependentUpon>frmMainLaporan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserInterface\frmMainMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserInterface\frmMainMaster.Designer.cs">
+      <DependentUpon>frmMainMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserInterface\frmMainTentang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserInterface\frmMainTentang.Designer.cs">
+      <DependentUpon>frmMainTentang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserInterface\frmMainTransaksi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserInterface\frmMainTransaksi.Designer.cs">
+      <DependentUpon>frmMainTransaksi.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laporan\crDaftarBarang.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>crDaftarBarang.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laporan\crDaftarPelanggan.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>crDaftarPelanggan.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laporan\crDaftarPemasok.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>crDaftarPemasok.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laporan\crLaporanPersediaan.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>crLaporanPersediaan.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laporan\crPenjualan.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>crPenjualan.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laporan\crPembelian.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>crPembelian.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laporan\frmCRViewer.resx">
+      <DependentUpon>frmCRViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laporan\frmLaporanDaftarBarang.resx">
+      <DependentUpon>frmLaporanDaftarBarang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laporan\frmLaporanDaftarPelanggan.resx">
+      <DependentUpon>frmLaporanDaftarPelanggan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laporan\frmLaporanDaftarPemasok.resx">
+      <DependentUpon>frmLaporanDaftarPemasok.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laporan\frmLaporanPembelian.resx">
+      <DependentUpon>frmLaporanPembelian.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laporan\frmLaporanPenjualan.resx">
+      <DependentUpon>frmLaporanPenjualan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Laporan\frmLaporanPersediaan.resx">
+      <DependentUpon>frmLaporanPersediaan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmBarang.resx">
+      <DependentUpon>frmBarang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmCariBarang.resx">
+      <DependentUpon>frmCariBarang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmCariPelanggan.resx">
+      <DependentUpon>frmCariPelanggan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmCariPemasok.resx">
+      <DependentUpon>frmCariPemasok.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmPelanggan.resx">
+      <DependentUpon>frmPelanggan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmPemasok.resx">
+      <DependentUpon>frmPemasok.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Transaksi\CariPembelian.resx">
+      <DependentUpon>CariPembelian.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaksi\CariPenjualan.resx">
+      <DependentUpon>CariPenjualan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaksi\CariPersediaan.resx">
+      <DependentUpon>CariPersediaan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaksi\frmPembelian.resx">
+      <DependentUpon>frmPembelian.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaksi\frmPenjualan.resx">
+      <DependentUpon>frmPenjualan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaksi\frmPersediaan.resx">
+      <DependentUpon>frmPersediaan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserInterface\frmMainLaporan.resx">
+      <DependentUpon>frmMainLaporan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserInterface\frmMainMaster.resx">
+      <DependentUpon>frmMainMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserInterface\frmMainTentang.resx">
+      <DependentUpon>frmMainTentang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserInterface\frmMainTransaksi.resx">
+      <DependentUpon>frmMainTransaksi.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Laporan\dsMythicalPonsel.xsc">
+      <DependentUpon>dsMythicalPonsel.xsd</DependentUpon>
+    </None>
+    <None Include="Laporan\dsMythicalPonsel.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsMythicalPonsel.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Laporan\dsMythicalPonsel.xss">
+      <DependentUpon>dsMythicalPonsel.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MYTHICALPONSEL.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\display.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Information.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Master.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Report.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Transaksi.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Persediaan.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pembelian.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pelanggan.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Vendor.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Barang.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Penjualan.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\inventory report.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\product_list.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\purchase_report.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sales_report.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vendor_list.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dftBarang.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dftPelanggan.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Wallpaper.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\c04f51b1-6011-4107-819e-e5077e8454d3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Logo de dial negro, iconos de computadora de correo electrónico de WhatsApp, texto, teléfonos móviles, zona png.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Round Black Facebook Fb Logo Icon Sign.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

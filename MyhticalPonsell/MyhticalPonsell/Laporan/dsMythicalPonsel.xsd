@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsMythicalPonsel" targetNamespace="http://tempuri.org/dsMythicalPonsel.xsd" xmlns:mstns="http://tempuri.org/dsMythicalPonsel.xsd" xmlns="http://tempuri.org/dsMythicalPonsel.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsMythicalPonsel" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dsMythicalPonsel" msprop:Generator_UserDSName="dsMythicalPonsel">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Pelanggan" msprop:Generator_TableClassName="PelangganDataTable" msprop:Generator_TableVarName="tablePelanggan" msprop:Generator_TablePropName="Pelanggan" msprop:Generator_RowDeletingName="PelangganRowDeleting" msprop:Generator_RowChangingName="PelangganRowChanging" msprop:Generator_RowEvHandlerName="PelangganRowChangeEventHandler" msprop:Generator_RowDeletedName="PelangganRowDeleted" msprop:Generator_UserTableName="Pelanggan" msprop:Generator_RowChangedName="PelangganRowChanged" msprop:Generator_RowEvArgName="PelangganRowChangeEvent" msprop:Generator_RowClassName="PelangganRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IDPelanggan" msprop:Generator_ColumnVarNameInTable="columnIDPelanggan" msprop:Generator_ColumnPropNameInRow="IDPelanggan" msprop:Generator_ColumnPropNameInTable="IDPelangganColumn" msprop:Generator_UserColumnName="IDPelanggan" type="xs:string" />
+              <xs:element name="NamaPelanggan" msprop:Generator_ColumnVarNameInTable="columnNamaPelanggan" msprop:Generator_ColumnPropNameInRow="NamaPelanggan" msprop:Generator_ColumnPropNameInTable="NamaPelangganColumn" msprop:Generator_UserColumnName="NamaPelanggan" type="xs:string" minOccurs="0" />
+              <xs:element name="Alamat" msprop:Generator_ColumnVarNameInTable="columnAlamat" msprop:Generator_ColumnPropNameInRow="Alamat" msprop:Generator_ColumnPropNameInTable="AlamatColumn" msprop:Generator_UserColumnName="Alamat" type="xs:string" minOccurs="0" />
+              <xs:element name="Telepon" msprop:Generator_ColumnVarNameInTable="columnTelepon" msprop:Generator_ColumnPropNameInRow="Telepon" msprop:Generator_ColumnPropNameInTable="TeleponColumn" msprop:Generator_UserColumnName="Telepon" type="xs:string" minOccurs="0" />
+              <xs:element name="Status" msprop:Generator_ColumnVarNameInTable="columnStatus" msprop:Generator_ColumnPropNameInRow="Status" msprop:Generator_ColumnPropNameInTable="StatusColumn" msprop:Generator_UserColumnName="Status" type="xs:unsignedByte" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Barang" msprop:Generator_TableClassName="BarangDataTable" msprop:Generator_TableVarName="tableBarang" msprop:Generator_TablePropName="Barang" msprop:Generator_RowDeletingName="BarangRowDeleting" msprop:Generator_RowChangingName="BarangRowChanging" msprop:Generator_RowEvHandlerName="BarangRowChangeEventHandler" msprop:Generator_RowDeletedName="BarangRowDeleted" msprop:Generator_UserTableName="Barang" msprop:Generator_RowChangedName="BarangRowChanged" msprop:Generator_RowEvArgName="BarangRowChangeEvent" msprop:Generator_RowClassName="BarangRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IDBarang" msprop:Generator_ColumnVarNameInTable="columnIDBarang" msprop:Generator_ColumnPropNameInRow="IDBarang" msprop:Generator_ColumnPropNameInTable="IDBarangColumn" msprop:Generator_UserColumnName="IDBarang" type="xs:string" />
+              <xs:element name="NamaBarang" msprop:Generator_ColumnVarNameInTable="columnNamaBarang" msprop:Generator_ColumnPropNameInRow="NamaBarang" msprop:Generator_ColumnPropNameInTable="NamaBarangColumn" msprop:Generator_UserColumnName="NamaBarang" type="xs:string" minOccurs="0" />
+              <xs:element name="Unit" msprop:Generator_ColumnVarNameInTable="columnUnit" msprop:Generator_ColumnPropNameInRow="Unit" msprop:Generator_ColumnPropNameInTable="UnitColumn" msprop:Generator_UserColumnName="Unit" type="xs:string" minOccurs="0" />
+              <xs:element name="HargaBeli" msprop:Generator_ColumnVarNameInTable="columnHargaBeli" msprop:Generator_ColumnPropNameInRow="HargaBeli" msprop:Generator_ColumnPropNameInTable="HargaBeliColumn" msprop:Generator_UserColumnName="HargaBeli" type="xs:long" minOccurs="0" />
+              <xs:element name="Status" msprop:Generator_ColumnVarNameInTable="columnStatus" msprop:Generator_ColumnPropNameInRow="Status" msprop:Generator_ColumnPropNameInTable="StatusColumn" msprop:Generator_UserColumnName="Status" type="xs:unsignedByte" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Pemasok" msprop:Generator_TableClassName="PemasokDataTable" msprop:Generator_TableVarName="tablePemasok" msprop:Generator_TablePropName="Pemasok" msprop:Generator_RowDeletingName="PemasokRowDeleting" msprop:Generator_RowChangingName="PemasokRowChanging" msprop:Generator_RowEvHandlerName="PemasokRowChangeEventHandler" msprop:Generator_RowDeletedName="PemasokRowDeleted" msprop:Generator_UserTableName="Pemasok" msprop:Generator_RowChangedName="PemasokRowChanged" msprop:Generator_RowEvArgName="PemasokRowChangeEvent" msprop:Generator_RowClassName="PemasokRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IDPemasok" msprop:Generator_ColumnVarNameInTable="columnIDPemasok" msprop:Generator_ColumnPropNameInRow="IDPemasok" msprop:Generator_ColumnPropNameInTable="IDPemasokColumn" msprop:Generator_UserColumnName="IDPemasok" type="xs:string" />
+              <xs:element name="NamaPemasok" msprop:Generator_ColumnVarNameInTable="columnNamaPemasok" msprop:Generator_ColumnPropNameInRow="NamaPemasok" msprop:Generator_ColumnPropNameInTable="NamaPemasokColumn" msprop:Generator_UserColumnName="NamaPemasok" type="xs:string" minOccurs="0" />
+              <xs:element name="Alamat" msprop:Generator_ColumnVarNameInTable="columnAlamat" msprop:Generator_ColumnPropNameInRow="Alamat" msprop:Generator_ColumnPropNameInTable="AlamatColumn" msprop:Generator_UserColumnName="Alamat" type="xs:string" minOccurs="0" />
+              <xs:element name="Telepon" msprop:Generator_ColumnVarNameInTable="columnTelepon" msprop:Generator_ColumnPropNameInRow="Telepon" msprop:Generator_ColumnPropNameInTable="TeleponColumn" msprop:Generator_UserColumnName="Telepon" type="xs:string" minOccurs="0" />
+              <xs:element name="Email" msprop:Generator_ColumnVarNameInTable="columnEmail" msprop:Generator_ColumnPropNameInRow="Email" msprop:Generator_ColumnPropNameInTable="EmailColumn" msprop:Generator_UserColumnName="Email" type="xs:string" minOccurs="0" />
+              <xs:element name="Status" msprop:Generator_ColumnVarNameInTable="columnStatus" msprop:Generator_ColumnPropNameInRow="Status" msprop:Generator_ColumnPropNameInTable="StatusColumn" msprop:Generator_UserColumnName="Status" type="xs:unsignedByte" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PembelianHeader" msprop:Generator_TableClassName="PembelianHeaderDataTable" msprop:Generator_TableVarName="tablePembelianHeader" msprop:Generator_TablePropName="PembelianHeader" msprop:Generator_RowDeletingName="PembelianHeaderRowDeleting" msprop:Generator_RowChangingName="PembelianHeaderRowChanging" msprop:Generator_RowEvHandlerName="PembelianHeaderRowChangeEventHandler" msprop:Generator_RowDeletedName="PembelianHeaderRowDeleted" msprop:Generator_UserTableName="PembelianHeader" msprop:Generator_RowChangedName="PembelianHeaderRowChanged" msprop:Generator_RowEvArgName="PembelianHeaderRowChangeEvent" msprop:Generator_RowClassName="PembelianHeaderRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IDPembelian" msprop:Generator_ColumnVarNameInTable="columnIDPembelian" msprop:Generator_ColumnPropNameInRow="IDPembelian" msprop:Generator_ColumnPropNameInTable="IDPembelianColumn" msprop:Generator_UserColumnName="IDPembelian" type="xs:string" />
+              <xs:element name="IDPemasok" msprop:Generator_ColumnVarNameInTable="columnIDPemasok" msprop:Generator_ColumnPropNameInRow="IDPemasok" msprop:Generator_ColumnPropNameInTable="IDPemasokColumn" msprop:Generator_UserColumnName="IDPemasok" type="xs:string" minOccurs="0" />
+              <xs:element name="TglPembelian" msprop:Generator_ColumnVarNameInTable="columnTglPembelian" msprop:Generator_ColumnPropNameInRow="TglPembelian" msprop:Generator_ColumnPropNameInTable="TglPembelianColumn" msprop:Generator_UserColumnName="TglPembelian" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Total" msprop:Generator_ColumnVarNameInTable="columnTotal" msprop:Generator_ColumnPropNameInRow="Total" msprop:Generator_ColumnPropNameInTable="TotalColumn" msprop:Generator_UserColumnName="Total" type="xs:long" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PembelianDetail" msprop:Generator_TableClassName="PembelianDetailDataTable" msprop:Generator_TableVarName="tablePembelianDetail" msprop:Generator_TablePropName="PembelianDetail" msprop:Generator_RowDeletingName="PembelianDetailRowDeleting" msprop:Generator_RowChangingName="PembelianDetailRowChanging" msprop:Generator_RowEvHandlerName="PembelianDetailRowChangeEventHandler" msprop:Generator_RowDeletedName="PembelianDetailRowDeleted" msprop:Generator_UserTableName="PembelianDetail" msprop:Generator_RowChangedName="PembelianDetailRowChanged" msprop:Generator_RowEvArgName="PembelianDetailRowChangeEvent" msprop:Generator_RowClassName="PembelianDetailRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IDPembelian" msprop:Generator_ColumnVarNameInTable="columnIDPembelian" msprop:Generator_ColumnPropNameInRow="IDPembelian" msprop:Generator_ColumnPropNameInTable="IDPembelianColumn" msprop:Generator_UserColumnName="IDPembelian" type="xs:string" minOccurs="0" />
+              <xs:element name="IDBarang" msprop:Generator_ColumnVarNameInTable="columnIDBarang" msprop:Generator_ColumnPropNameInRow="IDBarang" msprop:Generator_ColumnPropNameInTable="IDBarangColumn" msprop:Generator_UserColumnName="IDBarang" type="xs:string" minOccurs="0" />
+              <xs:element name="Kuantitas" msprop:Generator_ColumnVarNameInTable="columnKuantitas" msprop:Generator_ColumnPropNameInRow="Kuantitas" msprop:Generator_ColumnPropNameInTable="KuantitasColumn" msprop:Generator_UserColumnName="Kuantitas" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Persediaan" msprop:Generator_TableClassName="PersediaanDataTable" msprop:Generator_TableVarName="tablePersediaan" msprop:Generator_TablePropName="Persediaan" msprop:Generator_RowDeletingName="PersediaanRowDeleting" msprop:Generator_RowChangingName="PersediaanRowChanging" msprop:Generator_RowEvHandlerName="PersediaanRowChangeEventHandler" msprop:Generator_RowDeletedName="PersediaanRowDeleted" msprop:Generator_UserTableName="Persediaan" msprop:Generator_RowChangedName="PersediaanRowChanged" msprop:Generator_RowEvArgName="PersediaanRowChangeEvent" msprop:Generator_RowClassName="PersediaanRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IDBarang" msprop:Generator_ColumnVarNameInTable="columnIDBarang" msprop:Generator_ColumnPropNameInRow="IDBarang" msprop:Generator_ColumnPropNameInTable="IDBarangColumn" msprop:Generator_UserColumnName="IDBarang" type="xs:string" />
+              <xs:element name="Kuantitas" msprop:Generator_ColumnVarNameInTable="columnKuantitas" msprop:Generator_ColumnPropNameInRow="Kuantitas" msprop:Generator_ColumnPropNameInTable="KuantitasColumn" msprop:Generator_UserColumnName="Kuantitas" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PenjualanHeader" msprop:Generator_TableClassName="PenjualanHeaderDataTable" msprop:Generator_TableVarName="tablePenjualanHeader" msprop:Generator_TablePropName="PenjualanHeader" msprop:Generator_RowDeletingName="PenjualanHeaderRowDeleting" msprop:Generator_RowChangingName="PenjualanHeaderRowChanging" msprop:Generator_RowEvHandlerName="PenjualanHeaderRowChangeEventHandler" msprop:Generator_RowDeletedName="PenjualanHeaderRowDeleted" msprop:Generator_UserTableName="PenjualanHeader" msprop:Generator_RowChangedName="PenjualanHeaderRowChanged" msprop:Generator_RowEvArgName="PenjualanHeaderRowChangeEvent" msprop:Generator_RowClassName="PenjualanHeaderRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IDPenjualan" msprop:Generator_ColumnVarNameInTable="columnIDPenjualan" msprop:Generator_ColumnPropNameInRow="IDPenjualan" msprop:Generator_ColumnPropNameInTable="IDPenjualanColumn" msprop:Generator_UserColumnName="IDPenjualan" type="xs:string" minOccurs="0" />
+              <xs:element name="IDPelanggan" msprop:Generator_ColumnVarNameInTable="columnIDPelanggan" msprop:Generator_ColumnPropNameInRow="IDPelanggan" msprop:Generator_ColumnPropNameInTable="IDPelangganColumn" msprop:Generator_UserColumnName="IDPelanggan" type="xs:string" minOccurs="0" />
+              <xs:element name="TglPenjualan" msprop:Generator_ColumnVarNameInTable="columnTglPenjualan" msprop:Generator_ColumnPropNameInRow="TglPenjualan" msprop:Generator_ColumnPropNameInTable="TglPenjualanColumn" msprop:Generator_UserColumnName="TglPenjualan" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Total" msprop:Generator_ColumnVarNameInTable="columnTotal" msprop:Generator_ColumnPropNameInRow="Total" msprop:Generator_ColumnPropNameInTable="TotalColumn" msprop:Generator_UserColumnName="Total" type="xs:long" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PenjualanDetail" msprop:Generator_TableClassName="PenjualanDetailDataTable" msprop:Generator_TableVarName="tablePenjualanDetail" msprop:Generator_TablePropName="PenjualanDetail" msprop:Generator_RowDeletingName="PenjualanDetailRowDeleting" msprop:Generator_RowChangingName="PenjualanDetailRowChanging" msprop:Generator_RowEvHandlerName="PenjualanDetailRowChangeEventHandler" msprop:Generator_RowDeletedName="PenjualanDetailRowDeleted" msprop:Generator_UserTableName="PenjualanDetail" msprop:Generator_RowChangedName="PenjualanDetailRowChanged" msprop:Generator_RowEvArgName="PenjualanDetailRowChangeEvent" msprop:Generator_RowClassName="PenjualanDetailRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IDPenjualan" msprop:Generator_ColumnVarNameInTable="columnIDPenjualan" msprop:Generator_ColumnPropNameInRow="IDPenjualan" msprop:Generator_ColumnPropNameInTable="IDPenjualanColumn" msprop:Generator_UserColumnName="IDPenjualan" type="xs:string" minOccurs="0" />
+              <xs:element name="IDBarang" msprop:Generator_ColumnVarNameInTable="columnIDBarang" msprop:Generator_ColumnPropNameInRow="IDBarang" msprop:Generator_ColumnPropNameInTable="IDBarangColumn" msprop:Generator_UserColumnName="IDBarang" type="xs:string" minOccurs="0" />
+              <xs:element name="Kuantitas" msprop:Generator_ColumnVarNameInTable="columnKuantitas" msprop:Generator_ColumnPropNameInRow="Kuantitas" msprop:Generator_ColumnPropNameInTable="KuantitasColumn" msprop:Generator_UserColumnName="Kuantitas" type="xs:int" minOccurs="0" />
+              <xs:element name="HargaJual" msprop:Generator_ColumnVarNameInTable="columnHargaJual" msprop:Generator_ColumnPropNameInRow="HargaJual" msprop:Generator_ColumnPropNameInTable="HargaJualColumn" msprop:Generator_UserColumnName="HargaJual" type="xs:long" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Pelanggan" />
+      <xs:field xpath="mstns:IDPelanggan" />
+    </xs:unique>
+    <xs:unique name="Barang_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Barang" />
+      <xs:field xpath="mstns:IDBarang" />
+    </xs:unique>
+    <xs:unique name="Pemasok_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Pemasok" />
+      <xs:field xpath="mstns:IDPemasok" />
+    </xs:unique>
+    <xs:unique name="PembelianHeader_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:PembelianHeader" />
+      <xs:field xpath="mstns:IDPembelian" />
+    </xs:unique>
+    <xs:unique name="PembelianDetailKey1">
+      <xs:selector xpath=".//mstns:PembelianDetail" />
+      <xs:field xpath="mstns:IDPembelian" />
+      <xs:field xpath="mstns:IDBarang" />
+    </xs:unique>
+    <xs:unique name="Persediaan_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Persediaan" />
+      <xs:field xpath="mstns:IDBarang" />
+    </xs:unique>
+    <xs:unique name="PenjualanHeaderKey2">
+      <xs:selector xpath=".//mstns:PenjualanHeader" />
+      <xs:field xpath="mstns:IDPenjualan" />
+    </xs:unique>
+    <xs:unique name="PenjualanDetailKey1">
+      <xs:selector xpath=".//mstns:PenjualanDetail" />
+      <xs:field xpath="mstns:IDPenjualan" />
+      <xs:field xpath="mstns:IDBarang" />
+    </xs:unique>
+  </xs:element>
+  <xs:annotation>
+    <xs:appinfo>
+      <msdata:Relationship name="Pemasok_PembelianHeader" msdata:parent="Pemasok" msdata:child="PembelianHeader" msdata:parentkey="IDPemasok" msdata:childkey="IDPemasok" msprop:Generator_UserChildTable="PembelianHeader" msprop:Generator_ChildPropName="GetPembelianHeaderRows" msprop:Generator_UserRelationName="Pemasok_PembelianHeader" msprop:Generator_ParentPropName="PemasokRow" msprop:Generator_RelationVarName="relationPemasok_PembelianHeader" msprop:Generator_UserParentTable="Pemasok" />
+      <msdata:Relationship name="Barang_PembelianDetail" msdata:parent="Barang" msdata:child="PembelianDetail" msdata:parentkey="IDBarang" msdata:childkey="IDBarang" msprop:Generator_UserChildTable="PembelianDetail" msprop:Generator_ChildPropName="GetPembelianDetailRows" msprop:Generator_UserRelationName="Barang_PembelianDetail" msprop:Generator_ParentPropName="BarangRow" msprop:Generator_RelationVarName="relationBarang_PembelianDetail" msprop:Generator_UserParentTable="Barang" />
+      <msdata:Relationship name="PembelianHeader_PembelianDetail" msdata:parent="PembelianHeader" msdata:child="PembelianDetail" msdata:parentkey="IDPembelian" msdata:childkey="IDPembelian" msprop:Generator_UserChildTable="PembelianDetail" msprop:Generator_ChildPropName="GetPembelianDetailRows" msprop:Generator_UserRelationName="PembelianHeader_PembelianDetail" msprop:Generator_ParentPropName="PembelianHeaderRow" msprop:Generator_RelationVarName="relationPembelianHeader_PembelianDetail" msprop:Generator_UserParentTable="PembelianHeader" />
+      <msdata:Relationship name="Barang_Persediaan" msdata:parent="Barang" msdata:child="Persediaan" msdata:parentkey="IDBarang" msdata:childkey="IDBarang" msprop:Generator_UserChildTable="Persediaan" msprop:Generator_ChildPropName="GetPersediaanRows" msprop:Generator_UserRelationName="Barang_Persediaan" msprop:Generator_ParentPropName="BarangRow" msprop:Generator_RelationVarName="relationBarang_Persediaan" msprop:Generator_UserParentTable="Barang" />
+      <msdata:Relationship name="Pelanggan_PenjualanHeader" msdata:parent="Pelanggan" msdata:child="PenjualanHeader" msdata:parentkey="IDPelanggan" msdata:childkey="IDPelanggan" msprop:Generator_UserChildTable="PenjualanHeader" msprop:Generator_ChildPropName="GetPenjualanHeaderRows" msprop:Generator_UserRelationName="Pelanggan_PenjualanHeader" msprop:Generator_ParentPropName="PelangganRow" msprop:Generator_RelationVarName="relationPelanggan_PenjualanHeader" msprop:Generator_UserParentTable="Pelanggan" />
+      <msdata:Relationship name="Barang_PenjualanDetail" msdata:parent="Barang" msdata:child="PenjualanDetail" msdata:parentkey="IDBarang" msdata:childkey="IDBarang" msprop:Generator_UserChildTable="PenjualanDetail" msprop:Generator_ChildPropName="GetPenjualanDetailRows" msprop:Generator_UserRelationName="Barang_PenjualanDetail" msprop:Generator_ParentPropName="BarangRow" msprop:Generator_RelationVarName="relationBarang_PenjualanDetail" msprop:Generator_UserParentTable="Barang" />
+      <msdata:Relationship name="PenjualanHeader_PenjualanDetail" msdata:parent="PenjualanHeader" msdata:child="PenjualanDetail" msdata:parentkey="IDPenjualan" msdata:childkey="IDPenjualan" msprop:Generator_UserChildTable="PenjualanDetail" msprop:Generator_ChildPropName="GetPenjualanDetailRows" msprop:Generator_UserRelationName="PenjualanHeader_PenjualanDetail" msprop:Generator_ParentPropName="PenjualanHeaderRow" msprop:Generator_RelationVarName="relationPenjualanHeader_PenjualanDetail" msprop:Generator_UserParentTable="PenjualanHeader" />
+    </xs:appinfo>
+  </xs:annotation>
+</xs:schema>
